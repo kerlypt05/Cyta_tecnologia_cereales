@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Material de clase 6741 · UBU</title>
+<style>
+  :root{--paper:#fff;--desk:#eceae6;--ink:#1b1b1b;--soft:#555;--line:#cfccc6;--red:#15534B;--red-dark:#0E3B35;--info:#2e5f8a;color-scheme:light}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--desk);color:var(--ink);
+       font-family:'Source Sans 3','Segoe UI',Calibri,Arial,sans-serif;font-size:16px;line-height:1.5;padding:24px 16px}
+  .box{width:100%;max-width:420px;background:var(--paper);padding:30px 28px 24px;box-shadow:0 1px 3px rgba(0,0,0,.12);border-top:4px solid var(--red)}
+  .logo{display:block;width:100%;max-width:300px;height:auto}
+  .prof{margin:10px 0 0;font-size:14px;font-weight:700;color:var(--ink)}
+  h1{color:var(--red);font-size:20px;line-height:1.25;margin:22px 0 4px;text-wrap:balance}
+  p{margin:0 0 16px;color:var(--soft);font-size:15px}
+  label{display:block;font-weight:700;margin-bottom:6px}
+  input[type=password]{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:1px solid var(--line);border-radius:6px;color:var(--ink);background:#fff}
+  input[type=password]:focus{outline:3px solid var(--info);outline-offset:1px;border-color:var(--info)}
+  .rec{display:flex;align-items:center;gap:8px;margin:12px 0 18px;font-size:15px;font-weight:400}
+  .rec input{width:18px;height:18px;accent-color:var(--red)}
+  button{width:100%;font:inherit;font-weight:700;font-size:17px;color:#fff;background:var(--red);border:0;border-radius:6px;padding:12px;min-height:48px;cursor:pointer}
+  button:hover{background:var(--red-dark)}
+  button:disabled{opacity:.6;cursor:wait}
+  button:focus-visible{outline:3px solid var(--info);outline-offset:2px}
+  .err{color:var(--red);font-weight:700;min-height:1.5em;margin:10px 0 0;font-size:15px}
+  .pie{margin:18px 0 0;font-size:13px}
+</style>
+</head>
+<body>
+<main class="box">
+  <img class="logo" src="assets/logo_ubu.png" alt="Universidad de Burgos" width="640" height="244">
+  <p class="prof">Prof. Kerly Palacios</p>
+  <h1>Material de clase 6741 · UBU</h1>
+  <p>Tecnología de Productos Derivados de Cereales y Bebidas Alcohólicas (6741). Acceso con la clave publicada en UBUVirtual.</p>
+  <form id="f" autocomplete="on">
+    <label for="clave">Clave de acceso</label>
+    <input type="password" id="clave" name="password" autocomplete="current-password" required>
+    <label class="rec" for="rec"><input type="checkbox" id="rec">Recordar en este navegador</label>
+    <button type="submit" id="btn">Entrar</button>
+    <p class="err" id="err" role="alert"></p>
+  </form>
+  <p class="pie">Si no tenéis la clave, consultad UBUVirtual o al profesorado.</p>
+  <noscript><p class="err">Esta página necesita JavaScript activado.</p></noscript>
+</main>
+<script>
+(function(){
+  "use strict";
+  const D = {"v":1,"i":600000,"s":"En/SDIBpkEYx01zrnbYrKw==","n":"9BRF/LpYCj8ByPI2","c":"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"};
+  // Cada espacio (repositorio) guarda su clave por separado: comparten dominio en github.io
+  const CLAVE = "ubu6741-clave:" + (location.pathname.split("/")[1] || "raiz");
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  const leer = st => { try { return st.getItem(CLAVE); } catch (_) { return null; } };
+  const guardar = (st, v) => { try { st.setItem(CLAVE, v); } catch (_) {} };
+  const borrar = st => { try { st.removeItem(CLAVE); } catch (_) {} };
+  async function descifrar(pw) {
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
+    const k = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.i, hash: "SHA-256"},
+                                            base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+    return new TextDecoder().decode(await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.n)}, k, b64(D.c)));
+  }
+  function mostrar(doc) { document.open(); document.write(doc); document.close(); }
+  const f = document.getElementById("f"), btn = document.getElementById("btn"), err = document.getElementById("err");
+  if (!window.crypto || !crypto.subtle) { err.textContent = "Este navegador no puede abrir la página. Actualizadlo o usad otro."; btn.disabled = true; return; }
+  f.addEventListener("submit", async e => {
+    e.preventDefault(); err.textContent = ""; btn.disabled = true; btn.textContent = "Abriendo…";
+    const pw = document.getElementById("clave").value;
+    try {
+      const doc = await descifrar(pw);
+      guardar(sessionStorage, pw);
+      if (document.getElementById("rec").checked) guardar(localStorage, pw); else borrar(localStorage);
+      mostrar(doc);
+    } catch (_) {
+      err.textContent = "Clave incorrecta. Revisadla y volved a intentarlo.";
+      btn.disabled = false; btn.textContent = "Entrar";
+    }
+  });
+  // «?salir» borra la clave recordada y muestra el formulario
+  if (new URLSearchParams(location.search).has("salir")) {
+    borrar(sessionStorage); borrar(localStorage);
+    try { history.replaceState(null, "", location.pathname); } catch (_) {}
+  }
+  const guardada = leer(sessionStorage) || leer(localStorage);
+  if (guardada) {
+    btn.disabled = true; btn.textContent = "Abriendo…";
+    descifrar(guardada).then(mostrar).catch(() => {
+      borrar(sessionStorage); borrar(localStorage);
+      btn.disabled = false; btn.textContent = "Entrar";
+      err.textContent = "La clave guardada ya no es válida. Escribid la clave vigente.";
+    });
+  }
+})();
+</script>
+</body>
+</html>

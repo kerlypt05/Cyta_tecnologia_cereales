@@ -1,0 +1,16 @@
+# Las fuentes en claro NO se publican: se conservan fuera del repositorio.
+fuentes/
+Fuentes/
+_fuentes/
+*.claro.html
+*.fuente.html
+
+# Herramientas de construcción y trabajo local
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.zip

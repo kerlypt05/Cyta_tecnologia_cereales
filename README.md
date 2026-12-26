@@ -24,6 +24,7 @@ En este repositorio solo se publica material para estudiantes.
 
 | Recurso | Versión | Fecha | Contenido |
 |---|---|---|---|
+| Banco de ensayos reológicos de harinas | 5.0 | diciembre de 2026 | Escenas 3D y animaciones nuevas (30 pasos), tres casos por ensayo (rango inferior, dentro y fuera del rango), curvas recalculadas a partir de sus parámetros, lectura conjunta y fichas de proteína, gluten húmedo, Zeleny y Mixolab |
 | Banco de ensayos reológicos de harinas | 4.0 | noviembre de 2026 | Cuatro módulos: alveógrafo de Chopin, índice de caída, farinógrafo Brabender y extensógrafo Brabender, con casos docentes y gráficas comparativas |
 
 ## Mantenimiento
@@ -44,4 +45,4 @@ Requisito: Python 3 con `pip install cryptography`.
 
 ## Procedencia de los datos
 
-Cada módulo del simulador declara el origen de sus valores y cuáles son sintéticos. Las curvas del extensógrafo y los casos docentes del farinógrafo no son datos experimentales. No se declara conformidad con las normas de ensayo: las normas completas y los manuales de los equipos no forman parte de este material, que es ilustrativo y docente.
+Las condiciones de los ensayos siguen los métodos ISO y AACC de referencia. Los tres casos combinan valores publicados con otros construidos con fines docentes dentro de intervalos publicados. No se declara conformidad con las normas: el material es ilustrativo y docente.
